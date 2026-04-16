@@ -1,0 +1,96 @@
+/*  */
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    }
+body {
+    background: #f6f6f6;
+    color: #333;
+}
+
+
+  /* CONTACT SECTION */
+.contact {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: flex;
+    gap: 30px;
+
+}
+
+/* INFO */
+.info {
+    flex: 1;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.info h2 {
+      color: #111;
+      margin-bottom: 15px;
+    }
+
+.info p {
+      margin-bottom: 10px;
+}
+
+    /* FORM */
+.form {
+      flex: 1;
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+    .form h2 {
+      color: #111;
+      margin-bottom: 15px;
+}
+
+    .form input,
+    .form textarea,
+    .form select {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 12px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+}
+
+    .form select {
+      background: #fff;
+      cursor: pointer;
+}
+
+    .form button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      background: #ff4d6e79;
+      color: #fff;
+      font-size: 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+}
+
+    .form button:hover {
+      background:palevioletred;
+}
+
+
+    /* FOOTER */
+    footer {
+      background: palevioletred;
+      color: white;
+      text-align: center;
+      padding: 15px;
+}
+
+    

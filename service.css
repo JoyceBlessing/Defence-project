@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;                                                                                       
+  }
+
+
+
+
+    section {
+        padding: 50px 20px;
+        text-align: center;
+    }
+
+    .services {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        padding: 0 70px;
+    }
+
+    .card {
+        background: #ff4d6ec1;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        margin-top: 20px;
+       
+    }
+
+    .card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        
+    }
+    .card h3:hover {
+      color: gold;
+    }
+
+    .card h3 {
+        margin: 15px 0;
+    }
+  
+    .card img:hover {
+       transform: scale(1.09);
+    }
+
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 10px;
+        padding: 0 70px;
+    }
+
+    .gallery img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 10px;
+        margin-top:20px ;
+    } 
+    .gallery img:hover {
+       transform: scale(1.09);
+    }
+    .pricing {
+        background: #ff4d6e79;
+    }
+
+    .price-box {
+        margin: 10px auto;
+        max-width: 400px;
+        padding: 15px;
+        border-bottom: 1px solid #faf5f510;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    footer {
+        background: palevioletred;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+
+    button {
+        background: #e91e63;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        margin-top: 15px;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+
+    button:hover {
+        background: #ff4d6ec1;
+    }
+
+/* 📱 iPhone 14 Pro Max */
+@media (max-width: 430px) {
+
+  .hero h2 {
+    font-size: 1.8rem;
+  }
+
+  .services {
+    grid-template-columns: 1fr;
+  }
+}
+
+  
